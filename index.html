@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Today's Focus</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="background-aurora"></div>
+
+    <div class="glass-container">
+        <header>
+            <h1 id="date-display">오늘</h1>
+            <p class="subtitle">아름다운 일들이 일어날 거예요.</p>
+        </header>
+
+        <main>
+            <div class="input-group">
+                <input type="text" id="task-input" placeholder="어떤 일을 이루고 싶으신가요?" autocomplete="off">
+            </div>
+
+            <ul id="todo-list" class="todo-list">
+                <!-- Tasks will be injected here by JS -->
+            </ul>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
